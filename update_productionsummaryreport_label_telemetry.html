@@ -1,0 +1,1817 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prashant Chanaveeragoudar — Senior Software Engineer (.NET, Blazor, MES &amp; Data)</title>
+  <meta name="description" content="Official portfolio of Prashant Chanaveeragoudar — Software Engineer at Jendamark India from Dharwad, Karnataka, based in Pune. Specializing in .NET Core, Blazor, MES, SAP-ODIN integration, SQL Server, and NL2SQL." />
+  <meta name="keywords" content="Prashant Chanaveeragoudar, Prashant Chanaveeragoudar Software Engineer, Jendamark India, .NET Developer Pune, Blazor Developer, MES Engineer, Dharwad, KLS VDIT" />
+  <meta name="author" content="Prashant Chanaveeragoudar" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://prashantc3031.github.io/" />
+
+  <!-- Open Graph / Social Search Preview -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Prashant Chanaveeragoudar — Systems &amp; Full-Stack Software Engineer" />
+  <meta property="og:description" content="Portfolio of Prashant Chanaveeragoudar: .NET, ASP.NET Core, Blazor, Industrial MES, SAP-ODIN Integration, SQL Server, and NL2SQL systems." />
+  <meta property="og:url" content="https://prashantc3031.github.io/" />
+  <meta property="og:site_name" content="Prashant Chanaveeragoudar" />
+  <meta property="profile:first_name" content="Prashant" />
+  <meta property="profile:last_name" content="Chanaveeragoudar" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Prashant Chanaveeragoudar — Systems &amp; Full-Stack Engineer" />
+  <meta name="twitter:description" content="Official engineering portfolio of Prashant Chanaveeragoudar (.NET, Blazor, MES, SQL Server &amp; Industrial Data)." />
+
+  <!-- Google Knowledge Graph / JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://prashantc3031.github.io/#person",
+        "name": "Prashant Chanaveeragoudar",
+        "alternateName": ["Prashant B C", "Prashant Chanaveeragoudar Software Engineer"],
+        "jobTitle": "Software Engineer",
+        "description": "Systems and Full-Stack Software Engineer specializing in .NET, C#, ASP.NET Core, Blazor, Manufacturing Execution Systems (MES), SAP-ODIN integration, SQL Server, and NL2SQL.",
+        "url": "https://prashantc3031.github.io/",
+        "email": "mailto:preamkumarprash@gmail.com",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Jendamark India"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Dharwad, Karnataka, India"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Pune",
+          "addressRegion": "Maharashtra",
+          "addressCountry": "IN"
+        },
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "KLS Vishwanathrao Deshpande Institute of Technology (VDIT), Haliyal"
+          },
+          {
+            "@type": "EducationalOrganization",
+            "name": "St. John's Polytechnic, Hubballi"
+          }
+        ],
+        "knowsAbout": [
+          ".NET", "C#", "ASP.NET Core", "Blazor", "Web API", "FastAPI", "Python",
+          "Manufacturing Execution Systems (MES)", "Jendamark ODIN", "SAP Integration",
+          "Microsoft SQL Server", "NL2SQL", "Metabase", "Grafana"
+        ],
+        "sameAs": [
+          "https://github.com/PrashantC3031",
+          "https://www.linkedin.com/in/prashant-chanaveeragoudar-777b80143/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://prashantc3031.github.io/#website",
+        "url": "https://prashantc3031.github.io/",
+        "name": "Prashant Chanaveeragoudar",
+        "publisher": {
+          "@id": "https://prashantc3031.github.io/#person"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Space Grotesk', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            obsidian: '#0B0E14',
+            graphite: '#111622',
+            elevated: '#161D2E',
+            cyanvolt: '#22D3EE',
+            amberforge: '#F59E0B',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+
+    body {
+      background-color: #0B0E14;
+      color: #F1F5F9;
+      background-image:
+        radial-gradient(circle at 82% 8%, rgba(34, 211, 238, 0.065), transparent 36%),
+        radial-gradient(circle at 14% 38%, rgba(245, 158, 11, 0.045), transparent 34%),
+        linear-gradient(to right, rgba(148, 163, 184, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.045) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+    }
+
+    .hairline {
+      border-color: rgba(148, 163, 184, 0.14);
+    }
+
+    .hairline-strong {
+      border-color: rgba(148, 163, 184, 0.24);
+    }
+
+    .telemetry-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      letter-spacing: 0.03em;
+    }
+
+    /* Custom subtle scrollbars for drawers and modals */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0B0E14;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(148, 163, 184, 0.25);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(34, 211, 238, 0.45);
+    }
+  </style>
+</head>
+
+<body class="font-sans antialiased selection:bg-cyanvolt/20 selection:text-cyanvolt">
+
+  <!-- Toast / Status Banner -->
+  <div id="status-toast" class="fixed bottom-5 right-5 z-[70] hidden max-w-sm rounded-lg border border-cyanvolt/40 bg-graphite/95 px-4 py-3 font-mono text-xs text-slate-100 shadow-2xl backdrop-blur">
+    <div class="flex items-center gap-2.5">
+      <span class="h-2 w-2 rounded-full bg-cyanvolt"></span>
+      <span id="status-toast-text"></span>
+    </div>
+  </div>
+
+  <!-- Top Telemetry Navigation Bar -->
+  <header class="sticky top-0 z-40 border-b hairline bg-obsidian/85 backdrop-blur-md">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3.5 sm:px-6 lg:px-8">
+      <div class="flex items-center gap-3">
+        <a href="#top" class="flex items-center gap-2.5 group">
+          <img data-media-slot="profile" alt="Prashant Chanaveeragoudar" class="h-8 w-8 rounded-full border border-cyanvolt/50 object-cover bg-elevated" />
+          <div>
+            <span class="block font-display text-sm font-bold tracking-tight text-white group-hover:text-cyanvolt transition-colors">Prashant Chanaveeragoudar</span>
+            <span class="block telemetry-tag text-slate-400">SYSTEMS &amp; FULL-STACK • PUNE | DHARWAD, KA</span>
+          </div>
+        </a>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-6 telemetry-tag uppercase text-slate-400">
+        <a href="#timeline" class="hover:text-cyanvolt transition-colors">01. Experience</a>
+        <a href="#architecture-projects" class="hover:text-cyanvolt transition-colors">02. Systems &amp; Projects</a>
+        <a href="#stack-matrix" class="hover:text-cyanvolt transition-colors">03. Stack Matrix</a>
+        <a href="#education-profile" class="hover:text-cyanvolt transition-colors">04. Education</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button id="open-repo-drawer-btn" type="button" class="telemetry-tag inline-flex items-center gap-1.5 rounded-md border hairline-strong bg-graphite px-3 py-2 font-medium text-slate-200 hover:border-cyanvolt/60 hover:text-cyanvolt transition-colors">
+          <i class="fa-solid fa-sliders text-amberforge"></i>
+          <span>Media &amp; Repos</span>
+        </button>
+        <a data-social-link="linkedin" href="https://www.linkedin.com/in/prashant-chanaveeragoudar-777b80143/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" class="inline-flex h-8 w-8 items-center justify-center rounded-md border hairline-strong bg-graphite text-slate-200 hover:border-cyanvolt/60 hover:text-cyanvolt transition-colors">
+          <i class="fa-brands fa-linkedin-in text-xs"></i>
+        </a>
+        <a data-social-link="whatsapp" href="https://wa.me/917353376783" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Direct" class="inline-flex h-8 w-8 items-center justify-center rounded-md border hairline-strong bg-graphite text-emerald-400 hover:border-emerald-400/60 transition-colors">
+          <i class="fa-brands fa-whatsapp text-sm"></i>
+        </a>
+        <a data-social-link="github" href="https://github.com/PrashantC3031" target="_blank" rel="noopener noreferrer" class="telemetry-tag inline-flex items-center gap-1.5 rounded-md bg-cyanvolt px-3.5 py-2 font-semibold text-obsidian hover:bg-cyan-300 transition-colors">
+          <i class="fa-brands fa-github text-sm"></i>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero & Architectural Telemetry Overview -->
+  <section id="top" class="border-b hairline">
+    <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
+      <div class="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
+        <div class="lg:col-span-8">
+          <div class="inline-flex items-center gap-2 rounded-full border border-cyanvolt/30 bg-cyanvolt/10 px-3 py-1 telemetry-tag text-cyanvolt">
+            <span class="h-1.5 w-1.5 rounded-full bg-cyanvolt"></span>
+            <span>SENIOR SOFTWARE ENGINEER • .NET CORE, BLAZOR, MES &amp; DATA</span>
+          </div>
+
+          <h1 class="mt-5 font-display text-3xl font-bold tracking-tight text-white sm:text-5xl lg:text-[3.35rem] leading-[1.08]">
+            Production software, industrial MES workflows &amp; data pipelines built for shopfloor reliability.
+          </h1>
+
+          <p class="mt-5 max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base">
+            Software Engineer originally from <span class="font-semibold text-white">Dharwad, Karnataka</span> and based in <span class="font-semibold text-white">Pune, Maharashtra</span> with nearly 5 years of production experience across <span class="font-semibold text-white">.NET, C#, ASP.NET Core, Blazor, Web API, FastAPI, WPF</span>, and <span class="font-semibold text-white">Microsoft SQL Server</span>. Proven delivery across SAP–ODIN synchronization, dynamic CSV ingestion, NL2SQL production querying, real-time BI dashboards, and enterprise server/VM infrastructure for <span class="text-cyanvolt font-medium">MEML, Tech Mahindra, TATA Autocomp, SENSATA, AUDI, Ashok Leyland, Phyntelligence, Volektra, TCL, Taco Gotion, HMC, and BFL (KSSL)</span>.
+          </p>
+
+          <!-- Direct Social & Contact Strip -->
+          <div class="mt-6 flex flex-wrap items-center gap-2.5">
+            <a data-social-link="github" href="https://github.com/PrashantC3031" target="_blank" rel="noopener noreferrer" class="telemetry-tag inline-flex items-center gap-2 rounded-lg border hairline-strong bg-graphite px-3.5 py-2 text-slate-100 hover:border-cyanvolt/60 hover:text-cyanvolt transition-colors">
+              <i class="fa-brands fa-github text-cyanvolt"></i>
+              <span>GitHub</span>
+            </a>
+            <a data-social-link="linkedin" href="https://www.linkedin.com/in/prashant-chanaveeragoudar-777b80143/" target="_blank" rel="noopener noreferrer" class="telemetry-tag inline-flex items-center gap-2 rounded-lg border hairline-strong bg-graphite px-3.5 py-2 text-slate-100 hover:border-cyanvolt/60 hover:text-cyanvolt transition-colors">
+              <i class="fa-brands fa-linkedin-in text-sky-400"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a data-social-link="whatsapp" href="https://wa.me/917353376783" target="_blank" rel="noopener noreferrer" class="telemetry-tag inline-flex items-center gap-2 rounded-lg border hairline-strong bg-graphite px-3.5 py-2 text-slate-100 hover:border-emerald-400/60 hover:text-emerald-300 transition-colors">
+              <i class="fa-brands fa-whatsapp text-emerald-400"></i>
+              <span>WhatsApp</span>
+            </a>
+            <a data-social-link="email" href="mailto:preamkumarprash@gmail.com" class="telemetry-tag inline-flex items-center gap-2 rounded-lg border hairline-strong bg-graphite px-3.5 py-2 text-slate-100 hover:border-amberforge/60 hover:text-amberforge transition-colors">
+              <i class="fa-solid fa-envelope text-amberforge"></i>
+              <span data-contact-display="email">preamkumarprash@gmail.com</span>
+            </a>
+            <button id="copy-email-btn" type="button" class="telemetry-tag inline-flex items-center gap-1.5 rounded-lg border hairline bg-obsidian/80 px-3 py-2 text-slate-400 hover:text-white transition-colors" title="Copy email address">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy</span>
+            </button>
+          </div>
+
+          <div class="mt-7 flex flex-wrap items-center gap-3">
+            <a href="#architecture-projects" class="inline-flex items-center gap-2 rounded-md bg-white px-4 py-2.5 font-mono text-xs font-semibold text-obsidian hover:bg-cyanvolt transition-colors">
+              <span>Inspect Systems &amp; Repos</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <button id="hero-open-inspector-btn" type="button" class="inline-flex items-center gap-2 rounded-md border hairline-strong bg-graphite px-4 py-2.5 font-mono text-xs font-medium text-slate-200 hover:border-cyanvolt/50 hover:text-cyanvolt transition-colors">
+              <i class="fa-solid fa-diagram-project text-cyanvolt"></i>
+              <span>Open Architecture Inspector</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Telemetry & Portrait Command Card -->
+        <div class="lg:col-span-4">
+          <div class="rounded-xl border hairline-strong bg-graphite/90 p-5 shadow-xl">
+            <div class="flex items-center justify-between border-b hairline pb-3">
+              <span class="telemetry-tag font-semibold text-slate-300">ENGINEER PROFILE &amp; TELEMETRY</span>
+              <span class="telemetry-tag text-cyanvolt">PUNE • DHARWAD, KA</span>
+            </div>
+
+            <div class="mt-4 flex items-center gap-3.5 rounded-xl border hairline bg-obsidian/80 p-3">
+              <div class="relative group shrink-0">
+                <img data-media-slot="profile" alt="Prashant Chanaveeragoudar portrait" class="h-20 w-20 rounded-lg border border-cyanvolt/40 object-cover bg-elevated" />
+                <label title="Add or edit profile photo" class="absolute inset-0 flex cursor-pointer flex-col items-center justify-center rounded-lg bg-obsidian/75 opacity-0 transition-opacity group-hover:opacity-100 focus-within:opacity-100">
+                  <i class="fa-solid fa-camera text-sm text-cyanvolt"></i>
+                  <span class="mt-0.5 font-mono text-[9px] font-semibold text-white">EDIT PHOTO</span>
+                  <input type="file" accept="image/*" data-upload-slot="profile" class="sr-only" />
+                </label>
+                <label title="Change profile photo" class="absolute -bottom-1.5 -right-1.5 flex h-6 w-6 cursor-pointer items-center justify-center rounded-full border border-obsidian bg-cyanvolt text-obsidian shadow-md hover:bg-cyan-300 transition-colors">
+                  <i class="fa-solid fa-pen text-[10px]"></i>
+                  <input type="file" accept="image/*" data-upload-slot="profile" class="sr-only" />
+                </label>
+              </div>
+              <div class="min-w-0 flex-1">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="font-display text-sm font-bold text-white truncate">Prashant Chanaveeragoudar</div>
+                  <label class="telemetry-tag shrink-0 cursor-pointer rounded border border-cyanvolt/30 bg-cyanvolt/10 px-2 py-0.5 text-[10px] font-semibold text-cyanvolt hover:bg-cyanvolt hover:text-obsidian transition-colors">
+                    <i class="fa-solid fa-upload mr-1"></i>Photo
+                    <input type="file" accept="image/*" data-upload-slot="profile" class="sr-only" />
+                  </label>
+                </div>
+                <div class="mt-0.5 font-mono text-[11px] text-cyanvolt leading-snug">Full-Stack • MES • SQL • Data</div>
+                <div class="mt-1 font-mono text-[11px] text-slate-300 truncate">Hometown: Dharwad, Karnataka</div>
+                <div class="mt-1 text-[11px] text-slate-400 truncate" data-contact-display="email">preamkumarprash@gmail.com</div>
+              </div>
+            </div>
+
+            <div class="mt-3.5 grid grid-cols-2 gap-3">
+              <div class="rounded-lg border hairline bg-obsidian/70 p-3.5">
+                <div class="font-display text-2xl font-bold text-cyanvolt">12</div>
+                <div class="telemetry-tag mt-0.5 text-slate-400">CORE SYSTEMS</div>
+              </div>
+              <div class="rounded-lg border hairline bg-obsidian/70 p-3.5">
+                <div class="font-display text-2xl font-bold text-amberforge">12</div>
+                <div class="telemetry-tag mt-0.5 text-slate-400">AUTO / MFG CLIENTS</div>
+              </div>
+              <div class="rounded-lg border hairline bg-obsidian/70 p-3.5">
+                <div id="hero-repo-count" class="font-display text-2xl font-bold text-white">0/12</div>
+                <div class="telemetry-tag mt-0.5 text-slate-400">REPOS LINKED</div>
+              </div>
+            </div>
+
+            <div class="mt-4 flex flex-wrap gap-1.5 border-t hairline pt-3.5">
+              <span class="telemetry-tag rounded bg-elevated px-2 py-0.5 text-slate-300">MEML</span>
+              <span class="telemetry-tag rounded bg-elevated px-2 py-0.5 text-slate-300">Tech Mahindra</span>
+              <span class="telemetry-tag rounded bg-elevated px-2 py-0.5 text-slate-300">TATA Autocomp</span>
+              <span class="telemetry-tag rounded bg-elevated px-2 py-0.5 text-slate-300">SENSATA</span>
+              <span class="telemetry-tag rounded bg-elevated px-2 py-0.5 text-slate-300">AUDI</span>
+              <span class="telemetry-tag rounded bg-elevated px-2 py-0.5 text-slate-300">Ashok Leyland</span>
+              <span class="telemetry-tag rounded bg-elevated px-2 py-0.5 text-cyanvolt">Phyntelligence</span>
+              <span class="telemetry-tag rounded bg-elevated px-2 py-0.5 text-cyanvolt">Volektra</span>
+              <span class="telemetry-tag rounded bg-elevated px-2 py-0.5 text-cyanvolt">TCL</span>
+              <span class="telemetry-tag rounded bg-elevated px-2 py-0.5 text-cyanvolt">Taco Gotion</span>
+              <span class="telemetry-tag rounded bg-elevated px-2 py-0.5 text-cyanvolt">HMC</span>
+              <span class="telemetry-tag rounded bg-elevated px-2 py-0.5 text-cyanvolt">BFL (KSSL)</span>
+            </div>
+              <div class="rounded-lg border hairline bg-obsidian/70 p-3.5">
+                <div class="font-display text-2xl font-bold text-amberforge">11</div>
+                <div class="telemetry-tag mt-0.5 text-slate-400">AUTO / MFG CLIENTS</div>
+              </div>
+              <div class="rounded-lg border hairline bg-obsidian/70 p-3.5">
+                <div id="hero-repo-count" class="font-display text-2xl font-bold text-white">0/11</div>
+                <div class="telemetry-tag mt-0.5 text-slate-400">REPOS LINKED</div>
+              </div>
+            </div>
+
+            <div class="mt-4 flex flex-wrap gap-1.5 border-t hairline pt-3.5">
+              <span class="telemetry-tag rounded bg-elevated px-2 py-0.5 text-slate-300">MEML</span>
+              <span class="telemetry-tag rounded bg-elevated px-2 py-0.5 text-slate-300">Tech Mahindra</span>
+              <span class="telemetry-tag rounded bg-elevated px-2 py-0.5 text-slate-300">TATA Autocomp</span>
+              <span class="telemetry-tag rounded bg-elevated px-2 py-0.5 text-slate-300">SENSATA</span>
+              <span class="telemetry-tag rounded bg-elevated px-2 py-0.5 text-slate-300">AUDI</span>
+              <span class="telemetry-tag rounded bg-elevated px-2 py-0.5 text-slate-300">Ashok Leyland</span>
+              <span class="telemetry-tag rounded bg-elevated px-2 py-0.5 text-cyanvolt">Phyntelligence</span>
+              <span class="telemetry-tag rounded bg-elevated px-2 py-0.5 text-cyanvolt">Volektra</span>
+              <span class="telemetry-tag rounded bg-elevated px-2 py-0.5 text-cyanvolt">TCL</span>
+              <span class="telemetry-tag rounded bg-elevated px-2 py-0.5 text-cyanvolt">Taco Gotion</span>
+              <span class="telemetry-tag rounded bg-elevated px-2 py-0.5 text-cyanvolt">HMC</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01. Interactive Career Timeline Scrubber -->
+  <section id="timeline" class="border-b hairline py-14 lg:py-16">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col justify-between gap-4 border-b hairline pb-5 sm:flex-row sm:items-end">
+        <div>
+          <span class="telemetry-tag font-semibold text-cyanvolt">01 / CAREER EXECUTION</span>
+          <h2 class="mt-1 font-display text-2xl font-bold tracking-tight text-white sm:text-3xl">Experience Timeline — Jendamark India</h2>
+        </div>
+        <span class="telemetry-tag text-slate-400">SELECT PHASE TO INSPECT SCOPE &amp; DELIVERABLES</span>
+      </div>
+
+      <!-- Scrubber Selector Tabs -->
+      <div id="timeline-tabs" class="mt-7 grid grid-cols-1 gap-3 md:grid-cols-3">
+        <button type="button" data-phase="phase-1" class="timeline-tab text-left rounded-xl border border-cyanvolt/60 bg-elevated p-4 transition-all">
+          <div class="flex items-center justify-between">
+            <span class="telemetry-tag font-semibold text-cyanvolt">PHASE 03 • CURRENT</span>
+            <span class="telemetry-tag text-slate-400">Jan 2024 – Nov 2026</span>
+          </div>
+          <div class="mt-1.5 font-display text-base font-bold text-white">Enterprise, Sync, NL2SQL &amp; Infra</div>
+          <div class="mt-1 text-xs text-slate-400">MEML, Tech Mahindra, TATA Autocomp, SENSATA, Phyntelligence, Volektra, TCL, Taco Gotion, HMC, BFL (KSSL)</div>
+        </button>
+
+        <button type="button" data-phase="phase-2" class="timeline-tab text-left rounded-xl border hairline bg-graphite/70 p-4 hover:border-slate-500/50 transition-all">
+          <div class="flex items-center justify-between">
+            <span class="telemetry-tag font-semibold text-slate-400">PHASE 02</span>
+            <span class="telemetry-tag text-slate-400">Feb 2023 – Dec 2023</span>
+          </div>
+          <div class="mt-1.5 font-display text-base font-bold text-white">Real Appraiser &amp; APIs</div>
+          <div class="mt-1 text-xs text-slate-400">AUDI</div>
+        </button>
+
+        <button type="button" data-phase="phase-3" class="timeline-tab text-left rounded-xl border hairline bg-graphite/70 p-4 hover:border-slate-500/50 transition-all">
+          <div class="flex items-center justify-between">
+            <span class="telemetry-tag font-semibold text-slate-400">PHASE 01</span>
+            <span class="telemetry-tag text-slate-400">Jan 2022 – Sep 2022</span>
+          </div>
+          <div class="mt-1.5 font-display text-base font-bold text-white">MES Lifecycle &amp; Crystal Reports</div>
+          <div class="mt-1 text-xs text-slate-400">Ashok Leyland</div>
+        </button>
+      </div>
+
+      <!-- Active Timeline Detail Card -->
+      <div id="timeline-detail" class="mt-5 rounded-xl border hairline-strong bg-graphite p-6 sm:p-7">
+        <!-- Populated dynamically via JS -->
+      </div>
+
+      <!-- Industrial Facility Showcase Card -->
+      <div class="mt-6 rounded-xl border hairline bg-graphite/80 p-5 sm:p-6">
+        <div class="grid grid-cols-1 gap-5 md:grid-cols-12 md:items-center">
+          <div class="md:col-span-5">
+            <div class="relative group">
+              <img data-media-slot="company" alt="Jendamark India industrial facility" class="h-52 w-full rounded-lg border hairline-strong object-cover bg-elevated" />
+              <label title="Add or edit company facility photo" class="absolute inset-0 flex cursor-pointer flex-col items-center justify-center rounded-lg bg-obsidian/75 opacity-0 transition-opacity group-hover:opacity-100 focus-within:opacity-100">
+                <i class="fa-solid fa-camera text-base text-cyanvolt"></i>
+                <span class="mt-1 font-mono text-[11px] font-semibold text-white">EDIT COMPANY PHOTO</span>
+                <input type="file" accept="image/*" data-upload-slot="company" class="sr-only" />
+              </label>
+              <label title="Change company photo" class="absolute bottom-2.5 right-2.5 flex cursor-pointer items-center gap-1.5 rounded-md border border-obsidian bg-cyanvolt px-2.5 py-1 font-mono text-[11px] font-semibold text-obsidian shadow-md hover:bg-cyan-300 transition-colors">
+                <i class="fa-solid fa-pen text-[10px]"></i>
+                <span>Edit Photo</span>
+                <input type="file" accept="image/*" data-upload-slot="company" class="sr-only" />
+              </label>
+            </div>
+          </div>
+          <div class="md:col-span-7 space-y-2.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="telemetry-tag rounded border border-cyanvolt/30 bg-cyanvolt/10 px-2.5 py-0.5 font-semibold text-cyanvolt">WORKPLACE &amp; OPERATIONS</span>
+                <span class="telemetry-tag text-slate-400">JENDAMARK INDIA • TECH | PEOPLE</span>
+              </div>
+              <label class="telemetry-tag shrink-0 cursor-pointer rounded border border-cyanvolt/30 bg-cyanvolt/10 px-2.5 py-1 text-[11px] font-semibold text-cyanvolt hover:bg-cyanvolt hover:text-obsidian transition-colors">
+                <i class="fa-solid fa-upload mr-1"></i>Change Photo
+                <input type="file" accept="image/*" data-upload-slot="company" class="sr-only" />
+              </label>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white">Shopfloor Execution, Enterprise Integration &amp; Infrastructure</h3>
+            <p class="text-sm leading-relaxed text-slate-300">
+              Delivering manufacturing execution workflows, SAP–ODIN synchronization, dynamic CSV ingestion pipelines, real-time production dashboards, and reliable enterprise server/VM operations across automotive and industrial programs.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02. Systems & Projects + Architecture Inspector -->
+  <section id="architecture-projects" class="border-b hairline py-14 lg:py-16">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col justify-between gap-4 border-b hairline pb-5 lg:flex-row lg:items-end">
+        <div>
+          <span class="telemetry-tag font-semibold text-amberforge">02 / SYSTEM ARCHITECTURE &amp; REPOSITORIES</span>
+          <h2 class="mt-1 font-display text-2xl font-bold tracking-tight text-white sm:text-3xl">Engineering Projects</h2>
+          <p class="mt-1.5 text-sm text-slate-400">Click <span class="text-slate-200 font-medium">Inspect Architecture</span> to view topology, data flow, and engineering decisions, or link your GitHub repository URL.</p>
+        </div>
+
+        <!-- Category Filters -->
+        <div id="project-filter-bar" class="flex flex-wrap gap-1.5">
+          <button type="button" data-cat="all" class="proj-filter-btn telemetry-tag rounded-md border border-cyanvolt bg-cyanvolt px-3 py-2 font-semibold text-obsidian transition-colors">All</button>
+          <button type="button" data-cat="fullstack-mes" class="proj-filter-btn telemetry-tag rounded-md border hairline-strong bg-graphite px-3 py-2 font-medium text-slate-300 hover:border-cyanvolt/50 hover:text-cyanvolt transition-colors">MES &amp; Integration</button>
+          <button type="button" data-cat="data-integration" class="proj-filter-btn telemetry-tag rounded-md border hairline-strong bg-graphite px-3 py-2 font-medium text-slate-300 hover:border-cyanvolt/50 hover:text-cyanvolt transition-colors">Full-Stack &amp; UI</button>
+          <button type="button" data-cat="ai-analytics" class="proj-filter-btn telemetry-tag rounded-md border hairline-strong bg-graphite px-3 py-2 font-medium text-slate-300 hover:border-cyanvolt/50 hover:text-cyanvolt transition-colors">AI / NL2SQL &amp; BI</button>
+        </div>
+      </div>
+
+      <div id="projects-grid" class="mt-7 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 03. Technical Stack Matrix -->
+  <section id="stack-matrix" class="border-b hairline py-14 lg:py-16">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="border-b hairline pb-5">
+        <span class="telemetry-tag font-semibold text-cyanvolt">03 / TECHNICAL CAPABILITY MATRIX</span>
+        <h2 class="mt-1 font-display text-2xl font-bold tracking-tight text-white sm:text-3xl">Stack &amp; Infrastructure</h2>
+      </div>
+
+      <div class="mt-7 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="rounded-xl border hairline bg-graphite/85 p-5">
+          <div class="flex items-center justify-between">
+            <span class="telemetry-tag font-semibold text-cyanvolt">LANGUAGES</span>
+            <i class="fa-solid fa-terminal text-xs text-slate-500"></i>
+          </div>
+          <div class="mt-3.5 flex flex-wrap gap-1.5">
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">C#</span>
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">Python</span>
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">JavaScript</span>
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">HTML</span>
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">CSS</span>
+          </div>
+        </div>
+
+        <div class="rounded-xl border hairline bg-graphite/85 p-5">
+          <div class="flex items-center justify-between">
+            <span class="telemetry-tag font-semibold text-cyanvolt">FRAMEWORKS &amp; UI</span>
+            <i class="fa-solid fa-layer-group text-xs text-slate-500"></i>
+          </div>
+          <div class="mt-3.5 flex flex-wrap gap-1.5">
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">.NET</span>
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">ASP.NET Core</span>
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">Blazor</span>
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">Web API</span>
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">FastAPI</span>
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">WPF</span>
+          </div>
+        </div>
+
+        <div class="rounded-xl border hairline bg-graphite/85 p-5">
+          <div class="flex items-center justify-between">
+            <span class="telemetry-tag font-semibold text-amberforge">DATABASES &amp; DATA</span>
+            <i class="fa-solid fa-database text-xs text-slate-500"></i>
+          </div>
+          <div class="mt-3.5 flex flex-wrap gap-1.5">
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">Microsoft SQL Server</span>
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">Stored Procedures</span>
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">ETL &amp; Traceability</span>
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">MySQL</span>
+          </div>
+        </div>
+
+        <div class="rounded-xl border hairline bg-graphite/85 p-5">
+          <div class="flex items-center justify-between">
+            <span class="telemetry-tag font-semibold text-amberforge">INDUSTRIAL &amp; INTEGRATION</span>
+            <i class="fa-solid fa-gears text-xs text-slate-500"></i>
+          </div>
+          <div class="mt-3.5 flex flex-wrap gap-1.5">
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">MES</span>
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">Jendamark ODIN</span>
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">SAP Integration</span>
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">SFTP</span>
+          </div>
+        </div>
+
+        <div class="rounded-xl border hairline bg-graphite/85 p-5">
+          <div class="flex items-center justify-between">
+            <span class="telemetry-tag font-semibold text-cyanvolt">BI &amp; REPORTING</span>
+            <i class="fa-solid fa-chart-line text-xs text-slate-500"></i>
+          </div>
+          <div class="mt-3.5 flex flex-wrap gap-1.5">
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">Metabase</span>
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">Grafana</span>
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">Crystal Reports</span>
+          </div>
+        </div>
+
+        <div class="rounded-xl border hairline bg-graphite/85 p-5">
+          <div class="flex items-center justify-between">
+            <span class="telemetry-tag font-semibold text-slate-300">INFRASTRUCTURE &amp; TOOLING</span>
+            <i class="fa-solid fa-server text-xs text-slate-500"></i>
+          </div>
+          <div class="mt-3.5 flex flex-wrap gap-1.5">
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">Dell PowerEdge</span>
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">VM Configuration</span>
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">Redundant VMs</span>
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">Veeam Backups</span>
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">Visual Studio</span>
+            <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">Git</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04. Education & Personal Interests -->
+  <section id="education-profile" class="py-14 lg:py-16">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="border-b hairline pb-5">
+        <span class="telemetry-tag font-semibold text-cyanvolt">04 / ACADEMIC &amp; PERSONAL</span>
+        <h2 class="mt-1 font-display text-2xl font-bold tracking-tight text-white sm:text-3xl">Education &amp; Interests</h2>
+      </div>
+
+      <div class="mt-7 grid grid-cols-1 gap-6 lg:grid-cols-12">
+        <div class="lg:col-span-8 grid grid-cols-1 gap-5 sm:grid-cols-2">
+          <div class="overflow-hidden rounded-xl border hairline bg-graphite/85 flex flex-col">
+            <img data-media-slot="vdit" alt="KLS VDIT Haliyal campus" class="h-44 w-full object-cover border-b hairline bg-elevated" />
+            <div class="p-5 flex-1">
+              <span class="telemetry-tag text-cyanvolt">BACHELOR OF ENGINEERING</span>
+              <h3 class="mt-1.5 font-display text-base font-bold text-white">Electronics &amp; Communication Engineering</h3>
+              <p class="mt-1 text-sm text-slate-400">KLS VDIT, Haliyal, Karnataka</p>
+            </div>
+          </div>
+
+          <div class="overflow-hidden rounded-xl border hairline bg-graphite/85 flex flex-col">
+            <img data-media-slot="stjohns" alt="St. John's Polytechnic Hubballi campus" class="h-44 w-full object-cover border-b hairline bg-elevated" />
+            <div class="p-5 flex-1">
+              <span class="telemetry-tag text-amberforge">DIPLOMA</span>
+              <h3 class="mt-1.5 font-display text-base font-bold text-white">Electronics &amp; Communication</h3>
+              <p class="mt-1 text-sm text-slate-400">St. John's Polytechnic, Hubballi, Karnataka</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-4 rounded-xl border hairline bg-graphite/85 p-5 flex flex-col justify-between">
+          <div>
+            <span class="telemetry-tag text-slate-400">BEYOND THE CONSOLE • INTERESTS</span>
+            <div class="mt-3.5 flex flex-wrap gap-2">
+              <span class="rounded-md border hairline bg-obsidian px-3 py-1.5 text-xs font-medium text-slate-200">Badminton</span>
+              <span class="rounded-md border hairline bg-obsidian px-3 py-1.5 text-xs font-medium text-slate-200">Trekking</span>
+              <span class="rounded-md border hairline bg-obsidian px-3 py-1.5 text-xs font-medium text-slate-200">Dance</span>
+              <span class="rounded-md border hairline bg-obsidian px-3 py-1.5 text-xs font-medium text-slate-200">Cycling</span>
+              <span class="rounded-md border border-cyanvolt/30 bg-cyanvolt/10 px-3 py-1.5 text-xs font-semibold text-cyanvolt">Cricket Analytics</span>
+            </div>
+          </div>
+
+          <div class="mt-6 border-t hairline pt-4 space-y-2 text-xs text-slate-300">
+            <div class="telemetry-tag text-slate-400">HOMETOWN &amp; DIRECT CHANNELS</div>
+            <div class="flex items-center gap-2 text-xs text-slate-200">
+              <i class="fa-solid fa-location-dot text-cyanvolt"></i>
+              <span>Hometown: <strong class="text-white">Dharwad, Karnataka</strong> • Work: Pune, MH</span>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <a data-social-link="github" href="https://github.com/PrashantC3031" target="_blank" rel="noopener noreferrer" class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1.5 text-slate-200 hover:border-cyanvolt hover:text-cyanvolt">GitHub</a>
+              <a data-social-link="linkedin" href="https://www.linkedin.com/in/prashant-chanaveeragoudar-777b80143/" target="_blank" rel="noopener noreferrer" class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1.5 text-slate-200 hover:border-cyanvolt hover:text-cyanvolt">LinkedIn</a>
+              <a data-social-link="whatsapp" href="https://wa.me/917353376783" target="_blank" rel="noopener noreferrer" class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1.5 text-emerald-300 hover:border-emerald-400">WhatsApp</a>
+              <a data-social-link="email" href="mailto:preamkumarprash@gmail.com" class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1.5 text-amberforge hover:border-amberforge">Email</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t hairline bg-graphite/60 py-8">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 text-xs text-slate-400 sm:flex-row sm:px-6 lg:px-8">
+      <span>Prashant Chanaveeragoudar • Senior Software Engineer (MES, .NET Core, Blazor, SQL &amp; Data) • Hometown: Dharwad, Karnataka</span>
+      <div class="flex flex-wrap items-center gap-4 font-mono">
+        <a data-social-link="github" href="https://github.com/PrashantC3031" target="_blank" rel="noopener noreferrer" class="text-cyanvolt hover:underline">GitHub</a>
+        <a data-social-link="linkedin" href="https://www.linkedin.com/in/prashant-chanaveeragoudar-777b80143/" target="_blank" rel="noopener noreferrer" class="text-slate-200 hover:text-cyanvolt">LinkedIn</a>
+        <a data-social-link="whatsapp" href="https://wa.me/917353376783" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">WhatsApp</a>
+        <a data-social-link="email" href="mailto:preamkumarprash@gmail.com" class="text-amberforge hover:underline" data-contact-display="email">preamkumarprash@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal: System Architecture & Data-Flow Inspector -->
+  <div id="arch-modal-backdrop" class="fixed inset-0 z-50 hidden items-center justify-center bg-obsidian/80 p-4 backdrop-blur-sm">
+    <div id="arch-modal-panel" class="max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border hairline-strong bg-graphite p-6 shadow-2xl sm:p-7">
+      <div class="flex items-start justify-between gap-4 border-b hairline pb-4">
+        <div>
+          <span id="arch-modal-category" class="telemetry-tag font-semibold text-cyanvolt"></span>
+          <h3 id="arch-modal-title" class="mt-1 font-display text-xl font-bold text-white sm:text-2xl"></h3>
+          <p id="arch-modal-context" class="mt-0.5 telemetry-tag text-slate-400"></p>
+        </div>
+        <button id="close-arch-modal-btn" type="button" aria-label="Close architecture inspector" class="rounded-lg border hairline bg-obsidian p-2.5 text-slate-300 hover:border-cyanvolt hover:text-cyanvolt transition-colors">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="mt-5 space-y-5">
+        <div>
+          <h4 class="telemetry-tag font-semibold text-amberforge">ARCHITECTURE TOPOLOGY</h4>
+          <p id="arch-modal-topology" class="mt-1.5 text-sm leading-relaxed text-slate-200"></p>
+        </div>
+
+        <div class="rounded-xl border hairline bg-obsidian/80 p-4">
+          <h4 class="telemetry-tag font-semibold text-cyanvolt">DATA &amp; CONTROL FLOW</h4>
+          <p id="arch-modal-flow" class="mt-2 font-mono text-xs leading-relaxed text-slate-300"></p>
+        </div>
+
+        <div>
+          <h4 class="telemetry-tag font-semibold text-slate-300">KEY ENGINEERING DECISIONS</h4>
+          <ul id="arch-modal-decisions" class="mt-2 space-y-2 text-sm text-slate-300"></ul>
+        </div>
+
+        <div>
+          <h4 class="telemetry-tag font-semibold text-slate-400">STACK</h4>
+          <div id="arch-modal-stack" class="mt-2 flex flex-wrap gap-1.5"></div>
+        </div>
+
+        <div class="rounded-xl border hairline-strong bg-elevated/70 p-4">
+          <label for="modal-repo-url-input" class="block telemetry-tag font-semibold text-white">GITHUB REPOSITORY URL</label>
+          <div class="mt-2 flex flex-col gap-2 sm:flex-row">
+            <input id="modal-repo-url-input" type="url" placeholder="https://github.com/PrashantC3031/repository-name" class="flex-1 rounded-lg border hairline-strong bg-obsidian px-3 py-2 font-mono text-xs text-white focus:border-cyanvolt focus:outline-none" />
+            <button id="modal-save-repo-btn" type="button" class="rounded-lg bg-cyanvolt px-4 py-2 font-mono text-xs font-semibold text-obsidian hover:bg-cyan-300 transition-colors">
+              Save Link
+            </button>
+          </div>
+          <div class="mt-3 flex items-center justify-between">
+            <a id="modal-external-repo-link" href="https://github.com/PrashantC3031" target="_blank" rel="noopener noreferrer" class="telemetry-tag inline-flex items-center gap-1.5 text-cyanvolt hover:underline">
+              <i class="fa-brands fa-github"></i>
+              <span id="modal-external-repo-label">Open on GitHub</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </a>
+            <button id="modal-open-exporter-btn" type="button" class="telemetry-tag text-slate-400 hover:text-white">
+              Manage All Repos &amp; Export →
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Drawer: GitHub Repository Manager & Standalone HTML Exporter -->
+  <div id="repo-drawer-backdrop" class="fixed inset-0 z-50 hidden bg-obsidian/75 backdrop-blur-xs">
+    <aside id="repo-drawer" class="ml-auto flex h-full w-full max-w-lg flex-col border-l hairline-strong bg-graphite shadow-2xl">
+      <div class="flex items-center justify-between border-b hairline bg-elevated px-5 py-4">
+        <div>
+          <span class="telemetry-tag font-semibold text-cyanvolt">MEDIA, CONTACT &amp; REPOSITORY EXPORTER</span>
+          <h3 class="font-display text-lg font-bold text-white">Photos, Links &amp; HTML Export</h3>
+        </div>
+        <button id="close-repo-drawer-btn" type="button" aria-label="Close repository manager" class="rounded-lg border hairline bg-obsidian p-2 text-slate-300 hover:border-cyanvolt hover:text-cyanvolt">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="flex-1 overflow-y-auto p-5 space-y-5">
+        <p class="text-xs leading-relaxed text-slate-400">
+          Customize contact channels, upload or override any of the 4 embedded photos, link GitHub project repositories, and export a standalone <code class="font-mono text-cyanvolt">index.html</code>.
+        </p>
+
+        <!-- Direct Contact & Social Links Editor -->
+        <div class="rounded-xl border hairline-strong bg-obsidian/70 p-4 space-y-3">
+          <div class="telemetry-tag font-semibold text-cyanvolt">SOCIAL &amp; DIRECT CONTACT CHANNELS</div>
+          <div>
+            <label for="contact-email-input" class="block telemetry-tag text-slate-400 mb-1">EMAIL ADDRESS</label>
+            <input id="contact-email-input" type="email" class="w-full rounded-lg border hairline bg-graphite px-3 py-2 font-mono text-xs text-white focus:border-cyanvolt focus:outline-none" />
+          </div>
+          <div>
+            <label for="contact-whatsapp-input" class="block telemetry-tag text-slate-400 mb-1">WHATSAPP LINK (E.G. HTTPS://WA.ME/91...)</label>
+            <input id="contact-whatsapp-input" type="url" class="w-full rounded-lg border hairline bg-graphite px-3 py-2 font-mono text-xs text-white focus:border-cyanvolt focus:outline-none" />
+          </div>
+          <div>
+            <label for="contact-linkedin-input" class="block telemetry-tag text-slate-400 mb-1">LINKEDIN URL</label>
+            <input id="contact-linkedin-input" type="url" class="w-full rounded-lg border hairline bg-graphite px-3 py-2 font-mono text-xs text-white focus:border-cyanvolt focus:outline-none" />
+          </div>
+          <div>
+            <label for="contact-github-input" class="block telemetry-tag text-slate-400 mb-1">GITHUB PROFILE URL</label>
+            <input id="contact-github-input" type="url" class="w-full rounded-lg border hairline bg-graphite px-3 py-2 font-mono text-xs text-white focus:border-cyanvolt focus:outline-none" />
+          </div>
+        </div>
+
+        <!-- 4 Embedded Photos Upload / Override Manager -->
+        <div class="rounded-xl border hairline-strong bg-obsidian/70 p-4 space-y-3">
+          <div class="telemetry-tag font-semibold text-amberforge">PORTFOLIO PHOTOGRAPHS (4 EMBEDDED ASSETS)</div>
+          <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+            <div class="rounded-lg border hairline bg-graphite p-3">
+              <div class="flex items-center gap-2.5">
+                <img data-media-slot="profile" alt="Profile preview" class="h-11 w-11 rounded object-cover border hairline" />
+                <div class="min-w-0 flex-1">
+                  <div class="text-xs font-semibold text-white truncate">Profile Portrait</div>
+                  <label class="telemetry-tag mt-1 inline-block cursor-pointer text-cyanvolt hover:underline">
+                    Replace Photo
+                    <input type="file" accept="image/*" data-upload-slot="profile" class="hidden" />
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="rounded-lg border hairline bg-graphite p-3">
+              <div class="flex items-center gap-2.5">
+                <img data-media-slot="company" alt="Company preview" class="h-11 w-11 rounded object-cover border hairline" />
+                <div class="min-w-0 flex-1">
+                  <div class="text-xs font-semibold text-white truncate">Jendamark Facility</div>
+                  <label class="telemetry-tag mt-1 inline-block cursor-pointer text-cyanvolt hover:underline">
+                    Replace Photo
+                    <input type="file" accept="image/*" data-upload-slot="company" class="hidden" />
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="rounded-lg border hairline bg-graphite p-3">
+              <div class="flex items-center gap-2.5">
+                <img data-media-slot="vdit" alt="VDIT preview" class="h-11 w-11 rounded object-cover border hairline" />
+                <div class="min-w-0 flex-1">
+                  <div class="text-xs font-semibold text-white truncate">KLS VDIT Campus</div>
+                  <label class="telemetry-tag mt-1 inline-block cursor-pointer text-cyanvolt hover:underline">
+                    Replace Photo
+                    <input type="file" accept="image/*" data-upload-slot="vdit" class="hidden" />
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="rounded-lg border hairline bg-graphite p-3">
+              <div class="flex items-center gap-2.5">
+                <img data-media-slot="stjohns" alt="St. John's preview" class="h-11 w-11 rounded object-cover border hairline" />
+                <div class="min-w-0 flex-1">
+                  <div class="text-xs font-semibold text-white truncate">St. John's Campus</div>
+                  <label class="telemetry-tag mt-1 inline-block cursor-pointer text-cyanvolt hover:underline">
+                    Replace Photo
+                    <input type="file" accept="image/*" data-upload-slot="stjohns" class="hidden" />
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="drawer-repo-list" class="space-y-3">
+          <!-- Populated dynamically -->
+        </div>
+
+        <!-- Add Custom Repository Entry -->
+        <div class="rounded-xl border border-dashed hairline-strong bg-obsidian/60 p-4 space-y-3">
+          <div class="telemetry-tag font-semibold text-amberforge">+ ADD CUSTOM PROJECT / REPOSITORY</div>
+          <input id="new-proj-title" type="text" placeholder="Project Title (e.g., SQL Traceability ETL Utility)" class="w-full rounded-lg border hairline bg-graphite px-3 py-2 text-xs text-white focus:border-cyanvolt focus:outline-none" />
+          <div class="grid grid-cols-1 gap-2 sm:grid-cols-2">
+            <select id="new-proj-cat" class="rounded-lg border hairline bg-graphite px-3 py-2 font-mono text-xs text-slate-200 focus:border-cyanvolt focus:outline-none">
+              <option value="fullstack-mes">Full-Stack &amp; MES</option>
+              <option value="data-integration">Data &amp; Integration</option>
+              <option value="ai-analytics">AI &amp; Analytics</option>
+            </select>
+            <input id="new-proj-stack" type="text" placeholder="Stack (e.g., C#, SQL Server)" class="rounded-lg border hairline bg-graphite px-3 py-2 font-mono text-xs text-white focus:border-cyanvolt focus:outline-none" />
+          </div>
+          <input id="new-proj-url" type="url" placeholder="https://github.com/PrashantC3031/your-repo" class="w-full rounded-lg border hairline bg-graphite px-3 py-2 font-mono text-xs text-white focus:border-cyanvolt focus:outline-none" />
+          <textarea id="new-proj-summary" rows="2" placeholder="Concise technical summary..." class="w-full rounded-lg border hairline bg-graphite px-3 py-2 text-xs text-white focus:border-cyanvolt focus:outline-none"></textarea>
+          <button id="add-custom-proj-btn" type="button" class="w-full rounded-lg border border-cyanvolt/50 bg-cyanvolt/10 px-3 py-2 font-mono text-xs font-semibold text-cyanvolt hover:bg-cyanvolt hover:text-obsidian transition-colors">
+            Add Project to Portfolio
+          </button>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-between gap-3 border-t hairline bg-elevated px-5 py-4">
+        <button id="drawer-save-btn" type="button" class="flex-1 rounded-lg bg-white px-4 py-2.5 font-mono text-xs font-semibold text-obsidian hover:bg-cyanvolt transition-colors">
+          Save All Links
+        </button>
+        <button id="drawer-export-btn" type="button" class="rounded-lg bg-cyanvolt px-4 py-2.5 font-mono text-xs font-semibold text-obsidian hover:bg-cyan-300 transition-colors">
+          Export Standalone HTML
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Embedded Data & Interactive Controller -->
+  <script id="systems-data-script">
+    const DEFAULT_CONTACTS = {
+      email: 'preamkumarprash@gmail.com',
+      whatsapp: 'https://wa.me/917353376783',
+      linkedin: 'https://www.linkedin.com/in/prashant-chanaveeragoudar-777b80143/',
+      github: 'https://github.com/PrashantC3031'
+    };
+
+    const DEFAULT_MEDIA = {
+      profile: 'data:image/svg+xml;utf8,' + encodeURIComponent(`
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+          <defs>
+            <radialGradient id="bg" cx="50%" cy="35%" r="65%">
+              <stop offset="0%" stop-color="#8b7d6b"/>
+              <stop offset="100%" stop-color="#3a332c"/>
+            </radialGradient>
+          </defs>
+          <rect width="400" height="400" fill="url(#bg)"/>
+          <path d="M55 400 C65 305, 125 270, 200 270 C275 270, 335 305, 345 400 Z" fill="#1b2a4a"/>
+          <polygon points="168,270 200,345 232,270" fill="#f8fafc"/>
+          <path d="M135 165 C135 105, 265 105, 265 165 C265 225, 238 258, 200 258 C162 258, 135 225, 135 165 Z" fill="#c88a65"/>
+          <path d="M132 152 C132 82, 268 82, 268 152 C255 112, 145 112, 132 152 Z" fill="#18181b"/>
+          <rect x="146" y="148" width="46" height="28" rx="6" fill="none" stroke="#18181b" stroke-width="5"/>
+          <rect x="208" y="148" width="46" height="28" rx="6" fill="none" stroke="#18181b" stroke-width="5"/>
+          <line x1="192" y1="160" x2="208" y2="160" stroke="#18181b" stroke-width="5"/>
+          <path d="M152 198 C162 242, 238 242, 248 198 C236 226, 164 226, 152 198 Z" fill="#27272a"/>
+          <path d="M178 214 Q200 225 222 214" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      `),
+      company: 'data:image/svg+xml;utf8,' + encodeURIComponent(`
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#3b3648"/>
+              <stop offset="100%" stop-color="#7c7382"/>
+            </linearGradient>
+          </defs>
+          <rect width="640" height="360" fill="url(#sky)"/>
+          <polygon points="180,105 560,65 560,295 180,315" fill="#1f6f3f"/>
+          <g stroke="#144b2a" stroke-width="3" opacity="0.55">
+            <line x1="210" y1="102" x2="210" y2="313"/><line x1="245" y1="98" x2="245" y2="311"/>
+            <line x1="280" y1="94" x2="280" y2="309"/><line x1="315" y1="90" x2="315" y2="307"/>
+            <line x1="350" y1="86" x2="350" y2="305"/><line x1="385" y1="82" x2="385" y2="303"/>
+            <line x1="420" y1="78" x2="420" y2="301"/><line x1="455" y1="74" x2="455" y2="299"/>
+          </g>
+          <rect x="205" y="65" width="355" height="44" rx="4" fill="#0f172a"/>
+          <text x="225" y="94" font-family="Arial, sans-serif" font-weight="900" font-size="26" fill="#38bdf8">JM</text>
+          <text x="275" y="94" font-family="Arial, sans-serif" font-weight="800" font-size="24" fill="#ffffff">JENDAMARK</text>
+          <rect x="275" y="98" width="260" height="5" fill="#f8fafc"/>
+          <rect x="275" y="135" width="110" height="125" fill="#fef08a" stroke="#0f172a" stroke-width="5"/>
+          <line x1="275" y1="178" x2="385" y2="178" stroke="#0f172a" stroke-width="4"/>
+          <line x1="275" y1="220" x2="385" y2="220" stroke="#0f172a" stroke-width="4"/>
+          <polygon points="0,335 640,285 640,360 0,360" fill="#64748b"/>
+          <rect x="135" y="255" width="95" height="36" rx="8" fill="#1e3a5f"/>
+          <rect x="255" y="258" width="115" height="40" rx="8" fill="#e2e8f0"/>
+          <rect x="405" y="266" width="105" height="38" rx="8" fill="#f1f5f9"/>
+        </svg>
+      `),
+      vdit: 'data:image/svg+xml;utf8,' + encodeURIComponent(`
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+          <rect width="640" height="360" fill="#bae6fd"/>
+          <rect x="0" y="75" width="640" height="55" fill="#94a3b8" opacity="0.45"/>
+          <rect x="115" y="105" width="435" height="190" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+          <rect x="275" y="72" width="95" height="35" fill="#cbd5e1"/>
+          <text x="292" y="96" font-family="Arial, sans-serif" font-weight="800" font-size="20" fill="#b91c1c">V D I T</text>
+          <g fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5">
+            <rect x="150" y="135" width="34" height="26"/><rect x="215" y="135" width="34" height="26"/>
+            <rect x="285" y="135" width="34" height="26"/><rect x="355" y="135" width="34" height="26"/>
+            <rect x="420" y="135" width="34" height="26"/><rect x="485" y="135" width="34" height="26"/>
+            <rect x="150" y="185" width="34" height="26"/><rect x="215" y="185" width="34" height="26"/>
+            <rect x="285" y="185" width="34" height="26"/><rect x="355" y="185" width="34" height="26"/>
+            <rect x="420" y="185" width="34" height="26"/><rect x="485" y="185" width="34" height="26"/>
+          </g>
+          <circle cx="85" cy="220" r="78" fill="#eab308"/>
+          <circle cx="145" cy="245" r="64" fill="#ca8a04"/>
+          <circle cx="565" cy="235" r="46" fill="#15803d"/>
+          <rect x="0" y="292" width="640" height="68" fill="#4d7c0f"/>
+        </svg>
+      `),
+      stjohns: 'data:image/svg+xml;utf8,' + encodeURIComponent(`
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+          <rect width="640" height="360" rx="18" fill="#bfdbfe"/>
+          <rect x="16" y="16" width="608" height="328" rx="14" fill="none" stroke="#7f1d1d" stroke-width="5"/>
+          <rect x="30" y="125" width="580" height="150" fill="#fde68a" stroke="#7f1d1d" stroke-width="3"/>
+          <rect x="240" y="175" width="145" height="38" fill="#1d4ed8"/>
+          <text x="248" y="199" font-family="Arial, sans-serif" font-weight="700" font-size="13" fill="#ffffff">ST. JOHN'S POLYTECHNIC</text>
+          <line x1="312" y1="90" x2="312" y2="285" stroke="#e2e8f0" stroke-width="3"/>
+          <rect x="20" y="275" width="600" height="55" fill="#65a30d"/>
+        </svg>
+      `)
+    };
+
+    const EXPERIENCE_PHASES = {
+      'phase-1': {
+        period: 'Jan 2024 – Nov 2026',
+        role: 'Software Engineer',
+        org: 'Jendamark India',
+        clients: ['MEML', 'Tech Mahindra', 'TATA Autocomp', 'SENSATA', 'Phyntelligence', 'Volektra', 'TCL', 'Taco Gotion', 'HMC', 'BFL (KSSL)'],
+        highlights: [
+          'Engineered full-stack enterprise web applications and custom operational reports using .NET, C#, ASP.NET Core, and Blazor.',
+          'Built a bi-directional data synchronization service between SAP and ODIN using Python and SFTP with structured error and transfer handling.',
+          'Implemented a Blazor-based Universal Data Import engine with dynamic column mapping to ingest inconsistent customer CSV schemas.',
+          'Developed a voice-activated NL2SQL application using FastAPI and Blazor to query shopfloor and production data via natural language.',
+          'Delivered industrial MES, component/assembly traceability, and shopfloor reporting workflows across Phyntelligence, Volektra, TCL, Taco Gotion, HMC, and BFL (KSSL).',
+          'Authored and optimized Microsoft SQL Server logic and advanced stored procedures; delivered live production monitoring dashboards in Metabase and Grafana.',
+          'Administered Dell PowerEdge enterprise servers, configured redundant virtual-machine environments, and maintained Veeam backup infrastructure.'
+        ]
+      },
+      'phase-2': {
+        period: 'Feb 2023 – Dec 2023',
+        role: 'Software Engineer',
+        org: 'Jendamark India',
+        clients: ['AUDI'],
+        highlights: [
+          'Led UI design and full-stack feature development for Real Appraiser, an enterprise vehicle appraisal application.',
+          'Integrated third-party APIs and maintained complex backend business rules and data workflows.',
+          'Built and maintained operational reporting dashboards supporting vehicle appraisal and review processes.'
+        ]
+      },
+      'phase-3': {
+        period: 'Jan 2022 – Sep 2022',
+        role: 'Software Engineer',
+        org: 'Jendamark India',
+        clients: ['Ashok Leyland'],
+        highlights: [
+          'Developed WPA-based Manufacturing Execution System (MES) applications across development, testing, and rollout phases.',
+          'Implemented Associate and Disassociate lifecycle operations through Web APIs for part/unit tracking.',
+          'Created SQL-driven Crystal Reports for production analysis and operational reporting.'
+        ]
+      }
+    };
+
+    const SYSTEM_PROJECTS = [
+      {
+        id: 'universal-data-import',
+        title: 'Universal Data Import Engine',
+        category: 'data-integration',
+        categoryLabel: 'Data & Integration',
+        context: 'Enterprise CSV Ingestion',
+        stack: ['Blazor', 'C#', 'CSV Processing', 'SQL Server'],
+        summary: 'Reusable ingestion engine with dynamic column mapping to normalize varied customer CSV layouts without code changes.',
+        topology: 'Blazor interactive mapping UI + C# streaming CSV parser + validation & SQL Server staging/upsert pipeline.',
+        flow: 'Customer CSV Upload -> Header & Schema Inspection -> Dynamic Field Mapping Rules -> Row Validation & Type Coercion -> SQL Server Batch Load & Audit Log',
+        decisions: [
+          'Decoupled incoming customer column headers from target database schemas via configurable mapping profiles.',
+          'Validated data types and required fields prior to commit to prevent partial or malformed shopfloor/enterprise records.'
+        ],
+        repoUrl: ''
+      },
+      {
+        id: 'sap-odin-sync',
+        title: 'SAP-ODIN Bi-Directional Integration',
+        category: 'fullstack-mes',
+        categoryLabel: 'Full-Stack & MES',
+        context: 'MEML · Tech Mahindra · TATA Autocomp · SENSATA',
+        stack: ['Python', 'SFTP', 'SAP', 'ODIN', 'SQL Server'],
+        summary: 'Synchronization service enabling bi-directional data exchange between SAP and the ODIN industrial system.',
+        topology: 'Scheduled Python integration worker + SFTP exchange channels + transformation & reconciliation layer across SAP and ODIN.',
+        flow: 'Outbound / Inbound Payload -> SFTP Transfer & Poll -> Schema & Business Rule Mapping -> Idempotent Upsert & Status Ack',
+        decisions: [
+          'Used SFTP-backed exchange pipelines with structured status tracking so transient network or file issues can be safely retried.',
+          'Maintained clear separation between transport handling and data mapping rules.'
+        ],
+        repoUrl: ''
+      },
+      {
+        id: 'voice-nl2sql',
+        title: 'Voice-Activated NL2SQL Application',
+        category: 'ai-analytics',
+        categoryLabel: 'AI & Analytics',
+        context: 'Production Data Querying',
+        stack: ['FastAPI', 'Blazor', 'AI / NL2SQL', 'SQL Server'],
+        summary: 'Voice-enabled application for querying production and shopfloor data through natural-language interaction.',
+        topology: 'Blazor voice/text client + FastAPI orchestration & SQL generation service + read-safe SQL Server query execution.',
+        flow: 'Voice / Text Prompt -> Intent & SQL Generation (FastAPI) -> Query Guardrails -> SQL Server Execution -> Result & Chart Rendering (Blazor)',
+        decisions: [
+          'Paired natural-language query translation with structured result presentation so users can inspect answers quickly.',
+          'Exposed modular FastAPI endpoints to keep prompt/SQL logic decoupled from the Blazor frontend.'
+        ],
+        repoUrl: ''
+      },
+      {
+        id: 'production-dashboards',
+        title: 'Production Monitoring Dashboards',
+        category: 'ai-analytics',
+        categoryLabel: 'AI & Analytics',
+        context: 'Real-Time Shopfloor BI',
+        stack: ['Metabase', 'Grafana', 'SQL Server', 'Stored Procedures'],
+        summary: 'Real-time dashboards for production monitoring using shopfloor telemetry and database-driven visualizations.',
+        topology: 'SQL Server views & stored procedures + Metabase and Grafana visualization layers.',
+        flow: 'Shopfloor & Production Tables -> SQL Views / Stored Procedures -> Metabase & Grafana Panels -> Live Shift & KPI Monitoring',
+        decisions: [
+          'Centralized aggregation logic in SQL Server views and stored procedures so BI panels stay consistent and responsive.'
+        ],
+        repoUrl: ''
+      },
+      {
+        id: 'mes-ashok-leyland',
+        title: 'MES Application',
+        category: 'fullstack-mes',
+        categoryLabel: 'Full-Stack & MES',
+        context: 'Ashok Leyland',
+        stack: ['MES', 'Web API', 'SQL Server', 'Crystal Reports'],
+        summary: 'WPA-based Manufacturing Execution System application with Associate/Disassociate Web APIs and SQL-based Crystal Reports.',
+        topology: 'WPA MES client + Web API lifecycle services + SQL Server + Crystal Reports.',
+        flow: 'Station Action -> Associate / Disassociate Web API -> SQL Server State & Traceability -> Crystal Reports Analytics',
+        decisions: [
+          'Enforced unit/part lifecycle transitions through dedicated Web API endpoints backed by SQL Server transaction history.'
+        ],
+        repoUrl: ''
+      },
+      {
+        id: 'phyntelligence-platform',
+        title: 'Phyntelligence Industrial Analytics & MES',
+        category: 'ai-analytics',
+        categoryLabel: 'AI & Analytics',
+        context: 'Phyntelligence',
+        stack: ['ASP.NET Core', 'Blazor', 'SQL Server', 'Python', 'BI Dashboards'],
+        summary: 'Production intelligence and analytics solution integrating shopfloor telemetry, stored procedure pipelines, and real-time operational reporting.',
+        topology: 'Blazor operational portal + ASP.NET Core Web API + SQL Server analytical procedures & KPI dashboards.',
+        flow: 'Shopfloor Telemetry -> Ingestion & Validation API -> SQL Server Analytical Models -> Real-Time KPI & Trend Views',
+        decisions: [
+          'Structured parameterized SQL Server stored procedures for low-latency shift, yield, and station performance reporting.'
+        ],
+        repoUrl: ''
+      },
+      {
+        id: 'volektra-ev-mes',
+        title: 'Volektra EV Assembly & Traceability System',
+        category: 'fullstack-mes',
+        categoryLabel: 'Full-Stack & MES',
+        context: 'Volektra',
+        stack: ['C#', 'ASP.NET Core', 'Web API', 'ODIN MES', 'SQL Server'],
+        summary: 'End-to-end EV assembly execution and serial traceability workflow connecting shopfloor stations with centralized production records.',
+        topology: 'ODIN station integration + C# Web API lifecycle services + SQL Server genealogy & quality tables.',
+        flow: 'Station Scan & Process Data -> Web API Validation -> SQL Server Unit Genealogy -> Quality & Shift Reports',
+        decisions: [
+          'Enforced station sequence and component genealogy checks in API middleware before allowing downstream assembly progression.'
+        ],
+        repoUrl: ''
+      },
+      {
+        id: 'tcl-production-integration',
+        title: 'TCL Production Data & Reporting Suite',
+        category: 'data-integration',
+        categoryLabel: 'Data & Integration',
+        context: 'TCL',
+        stack: ['C#', 'Blazor', 'SQL Server', 'Metabase', 'REST API'],
+        summary: 'Enterprise production data management and automated reporting suite streamlining line visibility and operational audits.',
+        topology: 'Blazor management console + .NET backend services + SQL Server reporting views & Metabase dashboards.',
+        flow: 'Line Event Capture -> .NET Processing Service -> SQL Server Curated Views -> Automated Reports & Live Dashboards',
+        decisions: [
+          'Standardized reporting schemas and audit trails so engineering and quality teams query a single source of truth.'
+        ],
+        repoUrl: ''
+      },
+      {
+        id: 'taco-gotion-battery-mes',
+        title: 'Taco Gotion Battery Pack MES & ERP Sync',
+        category: 'fullstack-mes',
+        categoryLabel: 'Full-Stack & MES',
+        context: 'Taco Gotion',
+        stack: ['ODIN', 'C#', 'Web API', 'SAP Integration', 'SQL Server'],
+        summary: 'Battery manufacturing execution and SAP-ODIN data integration supporting cell-to-pack traceability, process parameters, and ERP reconciliation.',
+        topology: 'ODIN shopfloor execution + SAP/SFTP integration bridge + SQL Server high-volume traceability store.',
+        flow: 'Cell / Module Association -> Process Parameter Capture -> SQL Server Traceability -> SAP Bi-Directional Sync',
+        decisions: [
+          'Designed resilient batch and transactional sync checkpoints between shopfloor ODIN stations and enterprise ERP schedules.'
+        ],
+        repoUrl: ''
+      },
+      {
+        id: 'hmc-manufacturing-portal',
+        title: 'HMC Shopfloor Execution & Monitoring System',
+        category: 'fullstack-mes',
+        categoryLabel: 'Full-Stack & MES',
+        context: 'HMC',
+        stack: ['ASP.NET Core', 'Blazor', 'Web API', 'SQL Server', 'Grafana'],
+        summary: 'Full-stack manufacturing execution and live line monitoring solution delivering real-time station status, alerts, and production reporting.',
+        topology: 'Blazor operator/supervisor UI + ASP.NET Core APIs + SQL Server + Grafana telemetry panels.',
+        flow: 'Station & PLC Events -> ASP.NET Core API -> SQL Server State & History -> Grafana & Blazor Live Monitoring',
+        decisions: [
+          'Combined lightweight API polling and indexed SQL Server time-window queries for responsive shopfloor visibility.'
+        ],
+        repoUrl: ''
+      },
+      {
+        id: 'bfl-kssl-mes',
+        title: 'BFL (KSSL) Production Traceability & MES Solution',
+        category: 'fullstack-mes',
+        categoryLabel: 'Full-Stack & MES',
+        context: 'BFL (KSSL)',
+        stack: ['.NET', 'C#', 'ASP.NET Core', 'Web API', 'ODIN MES', 'SQL Server'],
+        summary: 'Precision manufacturing execution and component traceability system supporting station process validation, quality logs, and operational reporting.',
+        topology: 'ODIN shopfloor station services + .NET / C# Web APIs + SQL Server traceability & quality reporting store.',
+        flow: 'Station Process & Inspection Data -> .NET Web API Validation -> SQL Server Genealogy & Audit Store -> Shift & Quality Reports',
+        decisions: [
+          'Enforced strict station-by-station process validation and serialized audit trails in SQL Server stored procedures.'
+        ],
+        repoUrl: ''
+      },
+      {
+        id: 'production-summary-report-dotnet6',
+        title: 'ProductionSummaryReport (.NET 6 Razor Pages)',
+        category: 'data-integration',
+        categoryLabel: 'Data & Integration',
+        context: 'Past GitHub Repo · .NET 6',
+        stack: ['.NET 6', 'Razor Pages', 'C#', 'SQL Server'],
+        summary: 'Earlier .NET 6 Razor Pages web application for Production Summary Reporting with SQL Server database integration.',
+        topology: '.NET 6 Razor Pages UI & server handlers + SQL Server reporting queries/procedures.',
+        flow: 'Filter & Report Request -> .NET 6 Razor Pages Handler -> SQL Server Query Execution -> Production Summary Report View',
+        decisions: [
+          'Built clean Razor Pages server-side reporting workflows backed by SQL Server for structured production summary visibility.'
+        ],
+        repoUrl: ''
+      }
+    ];
+
+    const STORAGE_KEY = 'prashant_systems_portfolio_v6';
+    const CONTACTS_STORAGE_KEY = 'prashant_contacts_v2';
+    const MEDIA_STORAGE_KEY = 'prashant_media_v1';
+
+    let currentPhase = 'phase-1';
+    let currentCategory = 'all';
+    let activeInspectorProjectId = null;
+
+    function getActiveContacts() {
+      try {
+        const raw = localStorage.getItem(CONTACTS_STORAGE_KEY);
+        if (!raw) return { ...DEFAULT_CONTACTS };
+        const parsed = JSON.parse(raw);
+        return {
+          email: (parsed.email || DEFAULT_CONTACTS.email).trim(),
+          whatsapp: (parsed.whatsapp || DEFAULT_CONTACTS.whatsapp).trim(),
+          linkedin: (parsed.linkedin || DEFAULT_CONTACTS.linkedin).trim(),
+          github: (parsed.github || DEFAULT_CONTACTS.github).trim()
+        };
+      } catch (_) {
+        return { ...DEFAULT_CONTACTS };
+      }
+    }
+
+    function saveContactsState(contacts) {
+      try {
+        localStorage.setItem(CONTACTS_STORAGE_KEY, JSON.stringify(contacts));
+      } catch (_) {}
+    }
+
+    function getActiveMedia() {
+      try {
+        const raw = localStorage.getItem(MEDIA_STORAGE_KEY);
+        if (!raw) return { ...DEFAULT_MEDIA };
+        const parsed = JSON.parse(raw);
+        return {
+          profile: parsed.profile || DEFAULT_MEDIA.profile,
+          company: parsed.company || DEFAULT_MEDIA.company,
+          vdit: parsed.vdit || DEFAULT_MEDIA.vdit,
+          stjohns: parsed.stjohns || DEFAULT_MEDIA.stjohns
+        };
+      } catch (_) {
+        return { ...DEFAULT_MEDIA };
+      }
+    }
+
+    function saveMediaState(media) {
+      try {
+        localStorage.setItem(MEDIA_STORAGE_KEY, JSON.stringify(media));
+      } catch (_) {}
+    }
+
+    function applyContactsAndMedia() {
+      const contacts = getActiveContacts();
+      const media = getActiveMedia();
+
+      document.querySelectorAll('[data-social-link="github"]').forEach(el => {
+        el.href = contacts.github || DEFAULT_CONTACTS.github;
+      });
+      document.querySelectorAll('[data-social-link="linkedin"]').forEach(el => {
+        el.href = contacts.linkedin || DEFAULT_CONTACTS.linkedin;
+      });
+      document.querySelectorAll('[data-social-link="whatsapp"]').forEach(el => {
+        el.href = contacts.whatsapp || DEFAULT_CONTACTS.whatsapp;
+      });
+      document.querySelectorAll('[data-social-link="email"]').forEach(el => {
+        const mailAddr = contacts.email || DEFAULT_CONTACTS.email;
+        el.href = `mailto:${mailAddr}`;
+      });
+      document.querySelectorAll('[data-contact-display="email"]').forEach(el => {
+        el.textContent = contacts.email || DEFAULT_CONTACTS.email;
+      });
+
+      document.querySelectorAll('[data-media-slot]').forEach(img => {
+        const key = img.getAttribute('data-media-slot');
+        if (media[key]) img.src = media[key];
+      });
+
+      const emailInp = document.getElementById('contact-email-input');
+      const waInp = document.getElementById('contact-whatsapp-input');
+      const liInp = document.getElementById('contact-linkedin-input');
+      const ghInp = document.getElementById('contact-github-input');
+      if (emailInp) emailInp.value = contacts.email;
+      if (waInp) waInp.value = contacts.whatsapp;
+      if (liInp) liInp.value = contacts.linkedin;
+      if (ghInp) ghInp.value = contacts.github;
+    }
+
+    function cloneDefaultProjects() {
+      return SYSTEM_PROJECTS.map(p => ({
+        ...p,
+        stack: [...p.stack],
+        decisions: [...p.decisions]
+      }));
+    }
+
+    function loadProjectsState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return cloneDefaultProjects();
+        const parsed = JSON.parse(raw);
+        if (!Array.isArray(parsed) || parsed.length === 0) return cloneDefaultProjects();
+
+        const customItems = parsed.filter(item => item && item.isCustom);
+        const repoMap = {};
+        parsed.forEach(item => {
+          if (item && item.id) repoMap[item.id] = (item.repoUrl || '').trim();
+        });
+
+        const mergedBase = cloneDefaultProjects().map(base => ({
+          ...base,
+          repoUrl: repoMap[base.id] || ''
+        }));
+
+        const sanitizedCustom = customItems.map(c => ({
+          id: String(c.id || ('custom-' + Date.now())),
+          title: String(c.title || 'Custom Repository'),
+          category: ['fullstack-mes', 'data-integration', 'ai-analytics'].includes(c.category) ? c.category : 'data-integration',
+          categoryLabel: c.category === 'fullstack-mes'
+            ? 'Full-Stack & MES'
+            : c.category === 'ai-analytics'
+              ? 'AI & Analytics'
+              : 'Data & Integration',
+          context: String(c.context || 'GitHub Project'),
+          stack: Array.isArray(c.stack) && c.stack.length ? c.stack.map(String) : ['GitHub'],
+          summary: String(c.summary || 'Custom engineering repository.'),
+          topology: String(c.topology || 'Standalone engineering service and repository implementation.'),
+          flow: String(c.flow || 'Input / Trigger -> Core Processing Logic -> Output / Persistence'),
+          decisions: Array.isArray(c.decisions) && c.decisions.length
+            ? c.decisions.map(String)
+            : ['Structured for clarity, maintainability, and reproducible execution.'],
+          repoUrl: String(c.repoUrl || '').trim(),
+          isCustom: true
+        }));
+
+        return [...mergedBase, ...sanitizedCustom];
+      } catch (_) {
+        return cloneDefaultProjects();
+      }
+    }
+
+    function saveProjectsState(items) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
+      } catch (_) {}
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('status-toast');
+      const text = document.getElementById('status-toast-text');
+      text.textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(window.__toastTimeout);
+      window.__toastTimeout = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2800);
+    }
+
+    function updateTelemetryCounts(items) {
+      const linked = items.filter(i => i.repoUrl && i.repoUrl.trim().length > 0).length;
+      const counter = document.getElementById('hero-repo-count');
+      if (counter) counter.textContent = `${linked}/${items.length}`;
+    }
+
+    function renderTimelinePhase(phaseKey) {
+      currentPhase = phaseKey;
+      const phase = EXPERIENCE_PHASES[phaseKey] || EXPERIENCE_PHASES['phase-1'];
+
+      document.querySelectorAll('.timeline-tab').forEach(btn => {
+        const isActive = btn.getAttribute('data-phase') === phaseKey;
+        btn.className = isActive
+          ? 'timeline-tab text-left rounded-xl border border-cyanvolt/60 bg-elevated p-4 transition-all shadow-lg shadow-cyanvolt/5'
+          : 'timeline-tab text-left rounded-xl border hairline bg-graphite/70 p-4 hover:border-slate-500/50 transition-all';
+
+        const badge = btn.querySelector('.telemetry-tag');
+        if (badge) {
+          badge.className = isActive
+            ? 'telemetry-tag font-semibold text-cyanvolt'
+            : 'telemetry-tag font-semibold text-slate-400';
+        }
+      });
+
+      const detailEl = document.getElementById('timeline-detail');
+      detailEl.innerHTML = `
+        <div class="flex flex-col justify-between gap-3 border-b hairline pb-4 sm:flex-row sm:items-center">
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h3 class="font-display text-xl font-bold text-white">${escapeHtml(phase.role)}</h3>
+              <span class="telemetry-tag rounded bg-cyanvolt/10 px-2.5 py-0.5 font-semibold text-cyanvolt border border-cyanvolt/30">${escapeHtml(phase.org)}</span>
+            </div>
+            <p class="mt-1 text-xs text-slate-400">
+              Clients: <span class="font-mono text-slate-200">${escapeHtml(phase.clients.join(' · '))}</span>
+            </p>
+          </div>
+          <span class="telemetry-tag shrink-0 rounded-md border hairline bg-obsidian px-3 py-1.5 text-amberforge font-medium">${escapeHtml(phase.period)}</span>
+        </div>
+
+        <ul class="mt-5 grid grid-cols-1 gap-3 md:grid-cols-2">
+          ${phase.highlights.map(item => `
+            <li class="flex items-start gap-2.5 rounded-lg border hairline bg-obsidian/65 p-3.5 text-sm leading-relaxed text-slate-300">
+              <span class="telemetry-tag mt-1 text-cyanvolt">▸</span>
+              <span>${escapeHtml(item)}</span>
+            </li>
+          `).join('')}
+        </ul>
+      `;
+    }
+
+    function renderProjectsGrid() {
+      const items = loadProjectsState();
+      const contacts = getActiveContacts();
+      updateTelemetryCounts(items);
+
+      const grid = document.getElementById('projects-grid');
+      const filtered = currentCategory === 'all'
+        ? items
+        : items.filter(p => p.category === currentCategory);
+
+      grid.innerHTML = filtered.map((proj, idx) => {
+        const hasRepo = proj.repoUrl && proj.repoUrl.trim().length > 0;
+        const href = hasRepo ? proj.repoUrl.trim() : contacts.github;
+        const repoText = hasRepo ? 'Repo' : 'GitHub';
+
+        return `
+          <article class="flex flex-col justify-between rounded-xl border hairline bg-graphite/90 p-5 hover:border-cyanvolt/40 transition-all">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="telemetry-tag text-slate-500">SYS-0${idx + 1} • ${escapeHtml(proj.categoryLabel.toUpperCase())}</span>
+                <span class="telemetry-tag rounded border hairline bg-obsidian px-2 py-0.5 text-amberforge">${escapeHtml(proj.context)}</span>
+              </div>
+
+              <h3 class="mt-3 font-display text-lg font-bold text-white">${escapeHtml(proj.title)}</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-400">${escapeHtml(proj.summary)}</p>
+
+              <div class="mt-4 flex flex-wrap gap-1.5">
+                ${proj.stack.map(tech => `
+                  <span class="telemetry-tag rounded border hairline bg-obsidian/80 px-2 py-0.5 text-slate-300">${escapeHtml(tech)}</span>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="mt-5 flex items-center justify-between gap-2 border-t hairline pt-4">
+              <button type="button" data-inspect-id="${escapeHtml(proj.id)}" class="inspect-arch-btn telemetry-tag inline-flex items-center gap-1.5 rounded-md border border-cyanvolt/35 bg-cyanvolt/10 px-2.5 py-1.5 font-semibold text-cyanvolt hover:bg-cyanvolt hover:text-obsidian transition-colors">
+                <i class="fa-solid fa-diagram-project"></i>
+                <span>Inspect</span>
+              </button>
+
+              <div class="flex items-center gap-3">
+                <button type="button" data-edit-repo-id="${escapeHtml(proj.id)}" class="quick-edit-repo telemetry-tag text-slate-400 hover:text-white transition-colors">
+                  ${hasRepo ? 'Edit URL' : '+ Link Repo'}
+                </button>
+                <a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer" class="telemetry-tag inline-flex items-center gap-1 font-medium text-slate-200 hover:text-cyanvolt transition-colors">
+                  <i class="fa-brands fa-github"></i>
+                  <span>${repoText}</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      document.querySelectorAll('.inspect-arch-btn').forEach(btn => {
+        btn.addEventListener('click', () => openArchitectureModal(btn.getAttribute('data-inspect-id')));
+      });
+
+      document.querySelectorAll('.quick-edit-repo').forEach(btn => {
+        btn.addEventListener('click', () => openRepoDrawer(btn.getAttribute('data-edit-repo-id')));
+      });
+    }
+
+    function openArchitectureModal(projectId) {
+      const items = loadProjectsState();
+      const proj = items.find(p => p.id === projectId) || items[0];
+      if (!proj) return;
+
+      activeInspectorProjectId = proj.id;
+      document.getElementById('arch-modal-category').textContent = proj.categoryLabel.toUpperCase();
+      document.getElementById('arch-modal-title').textContent = proj.title;
+      document.getElementById('arch-modal-context').textContent = `CONTEXT: ${proj.context}`;
+      document.getElementById('arch-modal-topology').textContent = proj.topology;
+      document.getElementById('arch-modal-flow').textContent = proj.flow;
+
+      document.getElementById('arch-modal-decisions').innerHTML = proj.decisions.map(d => `
+        <li class="flex items-start gap-2">
+          <span class="telemetry-tag mt-1 text-amberforge">•</span>
+          <span>${escapeHtml(d)}</span>
+        </li>
+      `).join('');
+
+      document.getElementById('arch-modal-stack').innerHTML = proj.stack.map(s => `
+        <span class="telemetry-tag rounded border hairline bg-obsidian px-2.5 py-1 text-slate-200">${escapeHtml(s)}</span>
+      `).join('');
+
+      const input = document.getElementById('modal-repo-url-input');
+      input.value = proj.repoUrl || '';
+
+      const extLink = document.getElementById('modal-external-repo-link');
+      const extLabel = document.getElementById('modal-external-repo-label');
+      const cleanUrl = (proj.repoUrl || '').trim();
+      const contacts = getActiveContacts();
+      extLink.href = cleanUrl || contacts.github;
+      extLabel.textContent = cleanUrl ? `Open Repository (${cleanUrl.replace(/^https?:\/\//, '')})` : 'Open GitHub Profile';
+
+      const backdrop = document.getElementById('arch-modal-backdrop');
+      backdrop.classList.remove('hidden');
+      backdrop.classList.add('flex');
+    }
+
+    function closeArchitectureModal() {
+      const backdrop = document.getElementById('arch-modal-backdrop');
+      backdrop.classList.add('hidden');
+      backdrop.classList.remove('flex');
+      activeInspectorProjectId = null;
+    }
+
+    function renderDrawerList(focusId = null) {
+      const items = loadProjectsState();
+      const container = document.getElementById('drawer-repo-list');
+
+      container.innerHTML = items.map(item => `
+        <div class="rounded-xl border hairline bg-obsidian/75 p-3.5">
+          <div class="flex items-center justify-between gap-2">
+            <label for="drawer-input-${escapeHtml(item.id)}" class="text-xs font-semibold text-white">${escapeHtml(item.title)}</label>
+            <span class="telemetry-tag text-slate-500">${escapeHtml(item.context)}</span>
+          </div>
+          <input
+            id="drawer-input-${escapeHtml(item.id)}"
+            data-repo-id="${escapeHtml(item.id)}"
+            type="url"
+            value="${escapeHtml(item.repoUrl || '')}"
+            placeholder="https://github.com/PrashantC3031/repo-name"
+            class="drawer-repo-input mt-2 w-full rounded-lg border hairline bg-graphite px-3 py-2 font-mono text-xs text-slate-100 focus:border-cyanvolt focus:outline-none"
+          />
+        </div>
+      `).join('');
+
+      if (focusId) {
+        const target = document.getElementById(`drawer-input-${focusId}`);
+        if (target) target.focus();
+      }
+    }
+
+    function openRepoDrawer(focusId = null) {
+      renderDrawerList(focusId);
+      document.getElementById('repo-drawer-backdrop').classList.remove('hidden');
+    }
+
+    function closeRepoDrawer() {
+      document.getElementById('repo-drawer-backdrop').classList.add('hidden');
+    }
+
+    function saveDrawerRepositoryUrls() {
+      const items = loadProjectsState();
+      document.querySelectorAll('.drawer-repo-input').forEach(inp => {
+        const id = inp.getAttribute('data-repo-id');
+        const found = items.find(p => p.id === id);
+        if (found) found.repoUrl = inp.value.trim();
+      });
+      saveProjectsState(items);
+
+      const emailVal = (document.getElementById('contact-email-input')?.value || '').trim();
+      const waVal = (document.getElementById('contact-whatsapp-input')?.value || '').trim();
+      const liVal = (document.getElementById('contact-linkedin-input')?.value || '').trim();
+      const ghVal = (document.getElementById('contact-github-input')?.value || '').trim();
+
+      saveContactsState({
+        email: emailVal || DEFAULT_CONTACTS.email,
+        whatsapp: waVal || DEFAULT_CONTACTS.whatsapp,
+        linkedin: liVal || DEFAULT_CONTACTS.linkedin,
+        github: ghVal || DEFAULT_CONTACTS.github
+      });
+
+      applyContactsAndMedia();
+      renderProjectsGrid();
+      showToast('Contact links, media & repositories saved.');
+    }
+
+    function addCustomProject() {
+      const titleInput = document.getElementById('new-proj-title');
+      const catSelect = document.getElementById('new-proj-cat');
+      const stackInput = document.getElementById('new-proj-stack');
+      const urlInput = document.getElementById('new-proj-url');
+      const summaryInput = document.getElementById('new-proj-summary');
+
+      const title = titleInput.value.trim();
+      if (!title) {
+        showToast('Enter a project title first.');
+        titleInput.focus();
+        return;
+      }
+
+      const category = catSelect.value;
+      const categoryLabel = category === 'fullstack-mes'
+        ? 'Full-Stack & MES'
+        : category === 'ai-analytics'
+          ? 'AI & Analytics'
+          : 'Data & Integration';
+
+      const stack = stackInput.value
+        .split(',')
+        .map(s => s.trim())
+        .filter(Boolean);
+
+      const newItem = {
+        id: 'custom-' + Date.now(),
+        title,
+        category,
+        categoryLabel,
+        context: 'GitHub Repository',
+        stack: stack.length ? stack : ['GitHub'],
+        summary: summaryInput.value.trim() || 'Engineering repository showcase.',
+        topology: 'Modular application/service implementation hosted on GitHub.',
+        flow: 'Request / Input -> Service Layer -> Data / Output',
+        decisions: ['Structured for clarity, maintainability, and practical reuse.'],
+        repoUrl: urlInput.value.trim(),
+        isCustom: true
+      };
+
+      const items = loadProjectsState();
+      items.push(newItem);
+      saveProjectsState(items);
+
+      titleInput.value = '';
+      stackInput.value = '';
+      urlInput.value = '';
+      summaryInput.value = '';
+
+      renderDrawerList();
+      renderProjectsGrid();
+      showToast(`Added "${title}" to portfolio.`);
+    }
+
+    function exportStandaloneHtml() {
+      // Persist any open drawer inputs first
+      if (!document.getElementById('repo-drawer-backdrop').classList.contains('hidden')) {
+        saveDrawerRepositoryUrls();
+      }
+
+      const currentItems = loadProjectsState();
+      const currentContacts = getActiveContacts();
+      const currentMedia = getActiveMedia();
+
+      try {
+        const docClone = document.documentElement.cloneNode(true);
+        const toast = docClone.querySelector('#status-toast');
+        if (toast) toast.classList.add('hidden');
+        const archModal = docClone.querySelector('#arch-modal-backdrop');
+        if (archModal) {
+          archModal.classList.add('hidden');
+          archModal.classList.remove('flex');
+        }
+        const drawerBackdrop = docClone.querySelector('#repo-drawer-backdrop');
+        if (drawerBackdrop) drawerBackdrop.classList.add('hidden');
+
+        // Apply active media & contact links directly into cloned DOM so standalone exports are self-contained
+        docClone.querySelectorAll('[data-media-slot]').forEach(img => {
+          const slot = img.getAttribute('data-media-slot');
+          if (currentMedia[slot]) img.setAttribute('src', currentMedia[slot]);
+        });
+        docClone.querySelectorAll('[data-social-link="github"]').forEach(el => el.setAttribute('href', currentContacts.github));
+        docClone.querySelectorAll('[data-social-link="linkedin"]').forEach(el => el.setAttribute('href', currentContacts.linkedin));
+        docClone.querySelectorAll('[data-social-link="whatsapp"]').forEach(el => el.setAttribute('href', currentContacts.whatsapp));
+        docClone.querySelectorAll('[data-social-link="email"]').forEach(el => el.setAttribute('href', `mailto:${currentContacts.email}`));
+        docClone.querySelectorAll('[data-contact-display="email"]').forEach(el => { el.textContent = currentContacts.email; });
+
+        // Bake custom items, saved repoUrls, contacts, and media into script inside exported HTML
+        const baseMap = {};
+        const exportedCustom = [];
+        currentItems.forEach(item => {
+          if (item.isCustom) {
+            exportedCustom.push(item);
+          } else {
+            baseMap[item.id] = item.repoUrl || '';
+          }
+        });
+
+        const scriptEl = docClone.querySelector('#systems-data-script');
+        if (scriptEl) {
+          const updatedBaseArray = SYSTEM_PROJECTS.map(base => ({
+            ...base,
+            repoUrl: baseMap[base.id] || ''
+          }));
+          const combinedExportList = [...updatedBaseArray, ...exportedCustom];
+
+          scriptEl.textContent = scriptEl.textContent
+            .replace(
+              /const SYSTEM_PROJECTS = \[[\s\S]*?\n    \];/,
+              `const SYSTEM_PROJECTS = ${JSON.stringify(combinedExportList, null, 2)};`
+            )
+            .replace(
+              /const DEFAULT_CONTACTS = \{[\s\S]*?\n    \};/,
+              `const DEFAULT_CONTACTS = ${JSON.stringify(currentContacts, null, 2)};`
+            )
+            .replace(
+              /const DEFAULT_MEDIA = \{[\s\S]*?\n    \};/,
+              `const DEFAULT_MEDIA = ${JSON.stringify(currentMedia, null, 2)};`
+            );
+        }
+
+        const outputHtml = '<!DOCTYPE html>\n' + docClone.outerHTML;
+        const blob = new Blob([outputHtml], { type: 'text/html;charset=utf-8' });
+        const blobUrl = URL.createObjectURL(blob);
+        const anchor = document.createElement('a');
+        anchor.href = blobUrl;
+        anchor.download = 'index.html';
+        document.body.appendChild(anchor);
+        anchor.click();
+        document.body.removeChild(anchor);
+        URL.revokeObjectURL(blobUrl);
+        showToast('Exported standalone index.html with photos, links & repos.');
+      } catch (_) {
+        showToast('Direct file download is restricted in this preview sandbox.');
+      }
+    }
+
+    // Event Wiring
+    document.getElementById('copy-email-btn').addEventListener('click', () => {
+      const addr = getActiveContacts().email;
+      const temp = document.createElement('textarea');
+      temp.value = addr;
+      document.body.appendChild(temp);
+      temp.select();
+      try {
+        document.execCommand('copy');
+        showToast(`Copied ${addr} to clipboard.`);
+      } catch (_) {
+        showToast(addr);
+      }
+      document.body.removeChild(temp);
+    });
+
+    document.querySelectorAll('[data-upload-slot]').forEach(fileInput => {
+      fileInput.addEventListener('change', e => {
+        const file = e.target.files && e.target.files[0];
+        const slot = fileInput.getAttribute('data-upload-slot');
+        if (!file || !slot) return;
+
+        const reader = new FileReader();
+        reader.onload = () => {
+          const rawDataUrl = String(reader.result || '');
+          const imgObj = new Image();
+          imgObj.onload = () => {
+            try {
+              const maxDim = slot === 'profile' ? 600 : 1200;
+              let w = imgObj.width;
+              let h = imgObj.height;
+              if (w > maxDim || h > maxDim) {
+                if (w > h) {
+                  h = Math.round((h * maxDim) / w);
+                  w = maxDim;
+                } else {
+                  w = Math.round((w * maxDim) / h);
+                  h = maxDim;
+                }
+              }
+              const canvas = document.createElement('canvas');
+              canvas.width = w;
+              canvas.height = h;
+              const ctx = canvas.getContext('2d');
+              ctx.drawImage(imgObj, 0, 0, w, h);
+              const compressedUrl = canvas.toDataURL('image/jpeg', 0.88);
+
+              const media = getActiveMedia();
+              media[slot] = compressedUrl;
+              saveMediaState(media);
+              applyContactsAndMedia();
+              showToast('Photo updated successfully.');
+            } catch (_) {
+              const media = getActiveMedia();
+              media[slot] = rawDataUrl;
+              saveMediaState(media);
+              applyContactsAndMedia();
+              showToast('Photo updated.');
+            }
+          };
+          imgObj.onerror = () => {
+            const media = getActiveMedia();
+            media[slot] = rawDataUrl;
+            saveMediaState(media);
+            applyContactsAndMedia();
+            showToast('Photo updated.');
+          };
+          imgObj.src = rawDataUrl;
+        };
+        reader.readAsDataURL(file);
+        fileInput.value = '';
+      });
+    });
+
+    document.querySelectorAll('.timeline-tab').forEach(btn => {
+      btn.addEventListener('click', () => renderTimelinePhase(btn.getAttribute('data-phase')));
+    });
+
+    document.querySelectorAll('.proj-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentCategory = btn.getAttribute('data-cat');
+        document.querySelectorAll('.proj-filter-btn').forEach(b => {
+          b.className = 'proj-filter-btn telemetry-tag rounded-md border hairline-strong bg-graphite px-3 py-2 font-medium text-slate-300 hover:border-cyanvolt/50 hover:text-cyanvolt transition-colors';
+        });
+        btn.className = 'proj-filter-btn telemetry-tag rounded-md border border-cyanvolt bg-cyanvolt px-3 py-2 font-semibold text-obsidian transition-colors';
+        renderProjectsGrid();
+      });
+    });
+
+    document.getElementById('hero-open-inspector-btn').addEventListener('click', () => {
+      const items = loadProjectsState();
+      if (items[0]) openArchitectureModal(items[0].id);
+    });
+
+    document.getElementById('close-arch-modal-btn').addEventListener('click', closeArchitectureModal);
+    document.getElementById('arch-modal-backdrop').addEventListener('click', e => {
+      if (e.target.id === 'arch-modal-backdrop') closeArchitectureModal();
+    });
+
+    document.getElementById('modal-save-repo-btn').addEventListener('click', () => {
+      if (!activeInspectorProjectId) return;
+      const val = document.getElementById('modal-repo-url-input').value.trim();
+      const items = loadProjectsState();
+      const target = items.find(p => p.id === activeInspectorProjectId);
+      if (target) {
+        target.repoUrl = val;
+        saveProjectsState(items);
+        renderProjectsGrid();
+        openArchitectureModal(target.id);
+        showToast('Project repository URL updated.');
+      }
+    });
+
+    document.getElementById('modal-open-exporter-btn').addEventListener('click', () => {
+      const targetId = activeInspectorProjectId;
+      closeArchitectureModal();
+      openRepoDrawer(targetId);
+    });
+
+    document.getElementById('open-repo-drawer-btn').addEventListener('click', () => openRepoDrawer());
+    document.getElementById('close-repo-drawer-btn').addEventListener('click', closeRepoDrawer);
+    document.getElementById('repo-drawer-backdrop').addEventListener('click', e => {
+      if (e.target.id === 'repo-drawer-backdrop') closeRepoDrawer();
+    });
+
+    document.getElementById('drawer-save-btn').addEventListener('click', () => {
+      saveDrawerRepositoryUrls();
+      closeRepoDrawer();
+    });
+
+    document.getElementById('add-custom-proj-btn').addEventListener('click', addCustomProject);
+    document.getElementById('drawer-export-btn').addEventListener('click', exportStandaloneHtml);
+
+    window.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        closeArchitectureModal();
+        closeRepoDrawer();
+      }
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      applyContactsAndMedia();
+      renderTimelinePhase(currentPhase);
+      renderProjectsGrid();
+    });
+  </script>
+</body>
+</html>
