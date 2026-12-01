@@ -1021,21 +1021,6 @@
         repoUrl: ''
       },
       {
-        id: 'real-appraiser-audi',
-        title: 'Real Appraiser',
-        category: 'data-integration',
-        categoryLabel: 'Data & Integration',
-        context: 'AUDI',
-        stack: ['.NET', 'C#', 'Full Stack', 'APIs', 'SQL Server'],
-        summary: 'Enterprise vehicle appraisal solution covering UI design, full-stack workflows, third-party API integration, and reporting.',
-        topology: '.NET full-stack application + third-party appraisal API connectors + SQL Server reporting layer.',
-        flow: 'Appraisal Intake UI -> Backend Business Logic & External APIs -> SQL Server Persistence -> Appraisal Reports & Dashboards',
-        decisions: [
-          'Combined responsive appraisal screens with external API integrations and structured reporting for consistent review workflows.'
-        ],
-        repoUrl: ''
-      },
-      {
         id: 'mes-ashok-leyland',
         title: 'MES Application',
         category: 'fullstack-mes',
@@ -1137,6 +1122,21 @@
         flow: 'Station Process & Inspection Data -> .NET Web API Validation -> SQL Server Genealogy & Audit Store -> Shift & Quality Reports',
         decisions: [
           'Enforced strict station-by-station process validation and serialized audit trails in SQL Server stored procedures.'
+        ],
+        repoUrl: ''
+      },
+      {
+        id: 'production-summary-report-dotnet6',
+        title: 'ProductionSummaryReport (.NET 6 Razor Pages)',
+        category: 'data-integration',
+        categoryLabel: 'Data & Integration',
+        context: 'Past GitHub Repo · .NET 6',
+        stack: ['.NET 6', 'Razor Pages', 'C#', 'SQL Server'],
+        summary: 'Earlier .NET 6 Razor Pages web application for Production Summary Reporting with SQL Server database integration.',
+        topology: '.NET 6 Razor Pages UI & server handlers + SQL Server reporting queries/procedures.',
+        flow: 'Filter & Report Request -> .NET 6 Razor Pages Handler -> SQL Server Query Execution -> Production Summary Report View',
+        decisions: [
+          'Built clean Razor Pages server-side reporting workflows backed by SQL Server for structured production summary visibility.'
         ],
         repoUrl: ''
       }
